@@ -1,1 +1,0 @@
-# silent-hill-townfall-platinum-guide
